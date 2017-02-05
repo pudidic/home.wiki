@@ -10,7 +10,6 @@ In progress
  * [[HIVE-14450] Vectorization: StringExpr::truncate() can assume 1 byte per-char minimum](https://issues.apache.org/jira/browse/HIVE-14450)
  * [[HIVE-13306] Better Decimal vectorization](https://issues.apache.org/jira/browse/HIVE-13306)
  * [[HIVE-12350] Boolean bitwise operation optimization for SIMD](https://issues.apache.org/jira/browse/HIVE-12350)
- * [[HIVE-12348] Byte array comparison optimization for SIMD](https://issues.apache.org/jira/browse/HIVE-12348)
  * [[HIVE-11529] Loop optimization for SIMD in IfExprLong\*Long\*](https://issues.apache.org/jira/browse/HIVE-11529)
  * [[HIVE-664] optimize UDF split](https://issues.apache.org/jira/browse/HIVE-664)
 * Bug
@@ -19,11 +18,12 @@ In progress
 
 Completed
 * Improvement
+ * [[HIVE-14573] Implement vectorized RLIKE and REGEXP filter expressions](https://issues.apache.org/jira/browse/HIVE-14573)
  * [[HIVE-12358] Categorize vectorization benchmarks into arithmetic, comparison, logic](https://issues.apache.org/jira/browse/HIVE-12358)
+ * [[HIVE-12348] Byte array comparison optimization for SIMD](https://issues.apache.org/jira/browse/HIVE-12348)
  * [[HIVE-11533] Loop optimization for SIMD in integer comparisons](https://issues.apache.org/jira/browse/HIVE-11533)
  * [[HIVE-11521] Loop optimization for SIMD in logical operators](https://issues.apache.org/jira/browse/HIVE-11521)
  * [[HIVE-10238] Loop optimization for SIMD in IfExprColumnColumn.txt](https://issues.apache.org/jira/browse/HIVE-10238)
- * [[HIVE-14573] Implement vectorized RLIKE and REGEXP filter expressions](https://issues.apache.org/jira/browse/HIVE-14573)
  * [[HIVE-5761] Implement vectorized support for the DATE data type](https://issues.apache.org/jira/browse/HIVE-5761)
  * [[HIVE-4945] Make RLIKE/REGEXP run end-to-end by updating VectorizationContext](https://issues.apache.org/jira/browse/HIVE-4945)
 * Bug
