@@ -2,7 +2,7 @@ Hive issues
 
 Work in progress
 * Improvement
- * [[HIVE-15816] Loop optimization for SIMD in IfExprDouble*Double*](https://issues.apache.org/jira/browse/HIVE-15816)
+ * [[HIVE-15816] Loop optimization for SIMD in IfExprDouble\*Double\*](https://issues.apache.org/jira/browse/HIVE-15816)
  * [[HIVE-15768] Vectorized JSON UDF](https://issues.apache.org/jira/browse/HIVE-15768)
  * [[HIVE-14450] Vectorization: StringExpr::truncate() can assume 1 byte per-char minimum](https://issues.apache.org/jira/browse/HIVE-14450)
  * [[HIVE-13306] Better Decimal vectorization](https://issues.apache.org/jira/browse/HIVE-13306)
