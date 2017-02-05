@@ -2,6 +2,7 @@ Hive issues
 
 In progress
 * Improvement
+ * [[HIVE-15816] Loop optimization for SIMD in IfExprDouble*Double*](https://issues.apache.org/jira/browse/HIVE-15816)
  * [[HIVE-15789] Vectorization: limit reduce vectorization to 32Mb chunks](https://issues.apache.org/jira/browse/HIVE-15789)
  * [[HIVE-15768] Vectorized JSON UDF](https://issues.apache.org/jira/browse/HIVE-15768)
  * [[HIVE-15743] vectorized text parsing: speed up double parse](https://issues.apache.org/jira/browse/HIVE-15743)
