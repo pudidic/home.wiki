@@ -21,7 +21,7 @@ Patch available
  * [[HIVE-15223] replace org.json usage in EximUtil with some alternative](https://issues.apache.org/jira/browse/HIVE-15223)
  * [[HIVE-15222] replace org.json usage in ExplainTask/TezTask related classes with some alternative](https://issues.apache.org/jira/browse/HIVE-15222)
 
-Completed
+Resolved
 * Improvement
  * [[HIVE-12358] Categorize vectorization benchmarks into arithmetic, comparison, logic](https://issues.apache.org/jira/browse/HIVE-12358)
  * [[HIVE-12348] Byte array comparison optimization for SIMD](https://issues.apache.org/jira/browse/HIVE-12348)
