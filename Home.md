@@ -1,6 +1,6 @@
 Hive issues
 
-Assigned
+**Assigned**
 * Improvement
  * [[HIVE-15824] Loop optimization for SIMD in double comparisons](https://issues.apache.org/jira/browse/HIVE-15824)
  * [[HIVE-15816] Loop optimization for SIMD in IfExprDouble\*Double\*](https://issues.apache.org/jira/browse/HIVE-15816)
@@ -9,7 +9,7 @@ Assigned
  * [[HIVE-12350] Boolean bitwise operation optimization for SIMD](https://issues.apache.org/jira/browse/HIVE-12350)
 * Bug
 
-Patch available
+**Patch available**
 * Improvement
  * [[HIVE-15789] Vectorization: limit reduce vectorization to 32Mb chunks](https://issues.apache.org/jira/browse/HIVE-15789)
  * [[HIVE-15743] vectorized text parsing: speed up double parse](https://issues.apache.org/jira/browse/HIVE-15743)
@@ -21,7 +21,7 @@ Patch available
  * [[HIVE-15223] replace org.json usage in EximUtil with some alternative](https://issues.apache.org/jira/browse/HIVE-15223)
  * [[HIVE-15222] replace org.json usage in ExplainTask/TezTask related classes with some alternative](https://issues.apache.org/jira/browse/HIVE-15222)
 
-Resolved
+**Resolved**
 * Improvement
  * [[HIVE-12358] Categorize vectorization benchmarks into arithmetic, comparison, logic](https://issues.apache.org/jira/browse/HIVE-12358)
  * [[HIVE-12348] Byte array comparison optimization for SIMD](https://issues.apache.org/jira/browse/HIVE-12348)
