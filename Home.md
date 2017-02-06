@@ -2,6 +2,7 @@ Hive issues
 
 Assigned
 * Improvement
+ * [[HIVE-15824] Loop optimization for SIMD in double comparisons](https://issues.apache.org/jira/browse/HIVE-15824)
  * [[HIVE-15816] Loop optimization for SIMD in IfExprDouble\*Double\*](https://issues.apache.org/jira/browse/HIVE-15816)
  * [[HIVE-15768] Vectorized JSON UDF](https://issues.apache.org/jira/browse/HIVE-15768)
  * [[HIVE-13306] Better Decimal vectorization](https://issues.apache.org/jira/browse/HIVE-13306)
