@@ -16,7 +16,6 @@ Patch available
  * [[HIVE-14573] Vectorization: Implement StringExpr::find()](https://issues.apache.org/jira/browse/HIVE-14573)
  * [[HIVE-14450] Vectorization: StringExpr::truncate() can assume 1 byte per-char minimum](https://issues.apache.org/jira/browse/HIVE-14450)
  * [[HIVE-11529] Loop optimization for SIMD in IfExprLong\*Long\*](https://issues.apache.org/jira/browse/HIVE-11529)
- * [[HIVE-664] optimize UDF split](https://issues.apache.org/jira/browse/HIVE-664)
 * Bug
  * [[HIVE-15223] replace org.json usage in EximUtil with some alternative](https://issues.apache.org/jira/browse/HIVE-15223)
  * [[HIVE-15222] replace org.json usage in ExplainTask/TezTask related classes with some alternative](https://issues.apache.org/jira/browse/HIVE-15222)
@@ -31,6 +30,7 @@ Resolved
  * [[HIVE-5761] Implement vectorized support for the DATE data type](https://issues.apache.org/jira/browse/HIVE-5761)
  * [[HIVE-4945] Make RLIKE/REGEXP run end-to-end by updating VectorizationContext](https://issues.apache.org/jira/browse/HIVE-4945)
  * [[HIVE-4642] Implement vectorized RLIKE and REGEXP filter expressions](https://issues.apache.org/jira/browse/HIVE-4642)
+ * [[HIVE-664] optimize UDF split](https://issues.apache.org/jira/browse/HIVE-664)
 * Bug
  * [[HIVE-5581] Implement vectorized year/month/day... etc. for string arguments](https://issues.apache.org/jira/browse/HIVE-5581)
  * [[HIVE-5490] SUBSTR(col, 1, 0) returns wrong result in vectorized mode](https://issues.apache.org/jira/browse/HIVE-5490)
