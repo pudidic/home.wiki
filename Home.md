@@ -1,8 +1,7 @@
 Hive issues
 
-**Watching**
-* [[HIVE-14233] Improve vectorization for ACID by eliminating row-by-row stitching](https://issues.apache.org/jira/browse/HIVE-14233)
-* [[HIVE-14199] Enable Bucket Pruning for ACID tables](https://issues.apache.org/jira/browse/HIVE-14199)
+**Idea**
+* [Apache Hive LLAP ACID Cache]
 
 **Assigned (5)**
 * Improvement
