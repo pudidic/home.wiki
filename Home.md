@@ -1,7 +1,7 @@
 Hive issues
 
 **Idea**
-* [Apache Hive LLAP ACID Cache]
+* [[Apache Hive LLAP ACID Cache|Apache-Hive-LLAP-ACID-Cache]]
 
 **Assigned (5)**
 * Improvement
