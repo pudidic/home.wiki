@@ -1,1 +1,3 @@
-Brain storming...
+TODO
+* Per split
+* Read deltas in memory
