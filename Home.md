@@ -3,7 +3,7 @@ Hive issues
 **Idea**
 * [[Apache Hive LLAP ACID Cache|Apache-Hive-LLAP-ACID-Cache]]
 
-**Assigned (5)**
+**Assigned (6)**
 * Improvement
  * [[HIVE-15824] Loop optimization for SIMD in double comparisons](https://issues.apache.org/jira/browse/HIVE-15824)
  * [[HIVE-15816] Loop optimization for SIMD in IfExprDouble\*Double\*](https://issues.apache.org/jira/browse/HIVE-15816)
