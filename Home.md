@@ -28,18 +28,10 @@ Hive issues
 **Resolved (16)**
 * Improvement
  * [[HIVE-14573] Vectorization: Implement StringExpr::find()](https://issues.apache.org/jira/browse/HIVE-14573)
- * **[[HIVE-10179] Optimization for SIMD instructions in Hive](https://issues.apache.org/jira/browse/HIVE-10179)**
-     * [[HIVE-12358] Categorize vectorization benchmarks into arithmetic, comparison, logic](https://issues.apache.org/jira/browse/HIVE-12358)
-     * [[HIVE-12348] Byte array comparison optimization for SIMD](https://issues.apache.org/jira/browse/HIVE-12348)
-     * [[HIVE-11533] Loop optimization for SIMD in integer comparisons](https://issues.apache.org/jira/browse/HIVE-11533)
-     * [[HIVE-11521] Loop optimization for SIMD in logical operators](https://issues.apache.org/jira/browse/HIVE-11521)
-     * [[HIVE-10238] Loop optimization for SIMD in IfExprColumnColumn.txt](https://issues.apache.org/jira/browse/HIVE-10238)
- * **[[HIVE-4160] Vectorized Query Execution in Hive](https://issues.apache.org/jira/browse/HIVE-4160)**
-     * [[HIVE-5761] Implement vectorized support for the DATE data type](https://issues.apache.org/jira/browse/HIVE-5761)
-     * [[HIVE-5581] Implement vectorized year/month/day... etc. for string arguments](https://issues.apache.org/jira/browse/HIVE-5581)
-     * [[HIVE-4945] Make RLIKE/REGEXP run end-to-end by updating VectorizationContext](https://issues.apache.org/jira/browse/HIVE-4945)
-     * [[HIVE-4642] Implement vectorized RLIKE and REGEXP filter expressions](https://issues.apache.org/jira/browse/HIVE-4642)
-     * [[HIVE-4548] Speed up vectorized LIKE filter for special cases abc%, %abc and %abc%](https://issues.apache.org/jira/browse/HIVE-4548)
+ * [[HIVE-10179] Optimization for SIMD instructions in Hive](https://issues.apache.org/jira/browse/HIVE-10179)
+     * [HIVE-12358](https://issues.apache.org/jira/browse/HIVE-12358), [HIVE-12348](https://issues.apache.org/jira/browse/HIVE-12348), [HIVE-11533](https://issues.apache.org/jira/browse/HIVE-11533), [HIVE-11521](https://issues.apache.org/jira/browse/HIVE-11521), [HIVE-10238](https://issues.apache.org/jira/browse/HIVE-10238)
+ * [[HIVE-4160] Vectorized Query Execution in Hive](https://issues.apache.org/jira/browse/HIVE-4160)
+     * [HIVE-5761](https://issues.apache.org/jira/browse/HIVE-5761), [HIVE-5581](https://issues.apache.org/jira/browse/HIVE-5581), [HIVE-4945](https://issues.apache.org/jira/browse/HIVE-4945), [HIVE-4642](https://issues.apache.org/jira/browse/HIVE-4642), [HIVE-4548](https://issues.apache.org/jira/browse/HIVE-4548)
  * [[HIVE-664] optimize UDF split](https://issues.apache.org/jira/browse/HIVE-664)
 * Bug
  * [[HIVE-5490] SUBSTR(col, 1, 0) returns wrong result in vectorized mode](https://issues.apache.org/jira/browse/HIVE-5490)
