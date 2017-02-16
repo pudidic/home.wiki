@@ -1,7 +1,9 @@
 Hive issues
 
-**Idea**
-* [[Apache Hive LLAP ACID Cache|Apache-Hive-LLAP-ACID-Cache]]
+**Watching**
+* [[HIVE-13471] TinyLFU cache](https://issues.apache.org/jira/browse/HIVE-13471)
+* [[HIVE-10203] Move fragment execution onto a thread pool](https://issues.apache.org/jira/browse/HIVE-10203)
+* [[HIVE-9987] LLAP: Add rack based scheduling of work](https://issues.apache.org/jira/browse/HIVE-9987)
 
 **Assigned (5)**
 * Improvement
