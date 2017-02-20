@@ -4,9 +4,9 @@ Hive issues
 * [[HIVE-13471] TinyLFU cache](https://issues.apache.org/jira/browse/HIVE-13471)
 * [[HIVE-10203] Move fragment execution onto a thread pool](https://issues.apache.org/jira/browse/HIVE-10203)
 * [[HIVE-9987] LLAP: Add rack based scheduling of work](https://issues.apache.org/jira/browse/HIVE-9987)
- * [[HIVE-15987] Replace ColumnVector.isNull boolean[] impl. with BitSet](https://issues.apache.org/jira/browse/HIVE-15987)
+* [[HIVE-15987] Replace ColumnVector.isNull boolean[] impl. with BitSet](https://issues.apache.org/jira/browse/HIVE-15987)
 
-**Assigned (6)**
+**Assigned (5)**
 * Improvement
  * [[HIVE-15824] Loop optimization for SIMD in double comparisons](https://issues.apache.org/jira/browse/HIVE-15824)
  * [[HIVE-15816] Loop optimization for SIMD in IfExprDouble\*Double\*](https://issues.apache.org/jira/browse/HIVE-15816)
