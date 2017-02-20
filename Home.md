@@ -5,6 +5,7 @@ Hive issues
 * [[HIVE-10203] Move fragment execution onto a thread pool](https://issues.apache.org/jira/browse/HIVE-10203)
 * [[HIVE-9987] LLAP: Add rack based scheduling of work](https://issues.apache.org/jira/browse/HIVE-9987)
 * [[HIVE-15987] Replace ColumnVector.isNull boolean[] impl. with BitSet](https://issues.apache.org/jira/browse/HIVE-15987)
+* [[HIVE-6949] VectorHashKeyWrapper hashCode() should use Murmur hash](https://issues.apache.org/jira/browse/HIVE-6949)
 
 **Assigned (5)**
 * Improvement
