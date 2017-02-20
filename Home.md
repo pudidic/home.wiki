@@ -9,8 +9,9 @@ Hive issues
 * [[HIVE-1721] use bloom filters to improve the performance of joins](https://issues.apache.org/jira/browse/HIVE-1721)
 * [[HIVE-535] Memory-efficient hash-based Aggregation](https://issues.apache.org/jira/browse/HIVE-535)
 
-**Assigned (5)**
+**Assigned (6)**
 * Improvement
+ * [[HIVE-15988] LLAP: cache ORC ACID deltas](https://issues.apache.org/jira/browse/HIVE-15988)
  * [[HIVE-15824] Loop optimization for SIMD in double comparisons](https://issues.apache.org/jira/browse/HIVE-15824)
  * [[HIVE-15816] Loop optimization for SIMD in IfExprDouble\*Double\*](https://issues.apache.org/jira/browse/HIVE-15816)
  * [[HIVE-15768] Vectorized JSON UDF](https://issues.apache.org/jira/browse/HIVE-15768)
