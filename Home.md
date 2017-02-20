@@ -7,6 +7,7 @@ Hive issues
 * [[HIVE-9987] LLAP: Add rack based scheduling of work](https://issues.apache.org/jira/browse/HIVE-9987)
 * [[HIVE-6949] VectorHashKeyWrapper hashCode() should use Murmur hash](https://issues.apache.org/jira/browse/HIVE-6949)
 * [[HIVE-1721] use bloom filters to improve the performance of joins](https://issues.apache.org/jira/browse/HIVE-1721)
+* [[HIVE-535] Memory-efficient hash-based Aggregation](https://issues.apache.org/jira/browse/HIVE-535)
 
 **Assigned (5)**
 * Improvement
