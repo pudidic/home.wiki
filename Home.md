@@ -1,14 +1,5 @@
 Hive issues
 
-**Watching**
-* [[HIVE-15987] Replace ColumnVector.isNull boolean[] impl. with BitSet](https://issues.apache.org/jira/browse/HIVE-15987)
-* [[HIVE-13471] TinyLFU cache](https://issues.apache.org/jira/browse/HIVE-13471)
-* [[HIVE-10203] Move fragment execution onto a thread pool](https://issues.apache.org/jira/browse/HIVE-10203)
-* [[HIVE-9987] LLAP: Add rack based scheduling of work](https://issues.apache.org/jira/browse/HIVE-9987)
-* [[HIVE-6949] VectorHashKeyWrapper hashCode() should use Murmur hash](https://issues.apache.org/jira/browse/HIVE-6949)
-* [[HIVE-1721] use bloom filters to improve the performance of joins](https://issues.apache.org/jira/browse/HIVE-1721)
-* [[HIVE-535] Memory-efficient hash-based Aggregation](https://issues.apache.org/jira/browse/HIVE-535)
-
 **Assigned (6)**
 * Improvement
  * [[HIVE-15988] LLAP: cache ORC ACID deltas](https://issues.apache.org/jira/browse/HIVE-15988)
