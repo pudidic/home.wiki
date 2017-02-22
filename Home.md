@@ -20,6 +20,7 @@ Hive issues
 * Bug
  * [[HIVE-15223] replace org.json usage in EximUtil with some alternative](https://issues.apache.org/jira/browse/HIVE-15223)
  * [[HIVE-15222] replace org.json usage in ExplainTask/TezTask related classes with some alternative](https://issues.apache.org/jira/browse/HIVE-15222)
+ * [[HIVE-1626] stop using java.util.Stack](https://issues.apache.org/jira/browse/HIVE-1626)
 
 **Resolved (16)**
 * Improvement
