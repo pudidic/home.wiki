@@ -1,5 +1,9 @@
 Hive issues
 
+| Time | Speed | SQL | Scale |
+|------|-------|-----|-------|
+| 1Q17 | [HIVE-15743](https://issues.apache.org/jira/browse/HIVE-15743), [HIVE-15741](https://issues.apache.org/jira/browse/HIVE-15741), [HIVE-14573](https://issues.apache.org/jira/browse/HIVE-14573), [HIVE-14450](https://issues.apache.org/jira/browse/HIVE-14450), [HIVE-12631](https://issues.apache.org/jira/browse/HIVE-12631), [HIVE-1626](https://issues.apache.org/jira/browse/HIVE-1626) | [HIVE-15975](https://issues.apache.org/jira/browse/HIVE-15975), [HIVE-15223](https://issues.apache.org/jira/browse/HIVE-15223), [HIVE-15222](https://issues.apache.org/jira/browse/HIVE-15222)| [HIVE-15789](https://issues.apache.org/jira/browse/HIVE-15789)|
+
 # Speed
 Assigned
  1. [[HIVE-15988] LLAP: cache ORC ACID deltas](https://issues.apache.org/jira/browse/HIVE-15988)
@@ -27,6 +31,7 @@ Resolved
 
 # Bug
 Patch
+ 1. [[HIVE-15975] Support the MOD function](https://issues.apache.org/jira/browse/HIVE-15975)
  1. [[HIVE-15223] replace org.json usage in EximUtil with some alternative](https://issues.apache.org/jira/browse/HIVE-15223)
  1. [[HIVE-15222] replace org.json usage in ExplainTask/TezTask related classes with some alternative](https://issues.apache.org/jira/browse/HIVE-15222)
 
@@ -39,7 +44,3 @@ Resolved
 # Scale
 Patch
  1. [[HIVE-15789] Vectorization: limit reduce vectorization to 32Mb chunks](https://issues.apache.org/jira/browse/HIVE-15789)
-
-# SQL
-Patch
- 1. [[HIVE-15975] Support the MOD function](https://issues.apache.org/jira/browse/HIVE-15975)
