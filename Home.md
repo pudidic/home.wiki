@@ -12,6 +12,7 @@ Assigned
  1. [[HIVE-15768] Vectorized JSON UDF](https://issues.apache.org/jira/browse/HIVE-15768)
  1. [[HIVE-13306] Better Decimal vectorization](https://issues.apache.org/jira/browse/HIVE-13306)
  1. [[HIVE-12350] Boolean bitwise operation optimization for SIMD](https://issues.apache.org/jira/browse/HIVE-12350)
+
 Resolved
  1. [[HIVE-14573] Vectorization: Implement StringExpr::find()](https://issues.apache.org/jira/browse/HIVE-14573)
  1. [[HIVE-10179] Optimization for SIMD instructions in Hive](https://issues.apache.org/jira/browse/HIVE-10179)
@@ -19,6 +20,7 @@ Resolved
  1. [[HIVE-4160] Vectorized Query Execution in Hive](https://issues.apache.org/jira/browse/HIVE-4160)
      * [HIVE-5761](https://issues.apache.org/jira/browse/HIVE-5761), [HIVE-5581](https://issues.apache.org/jira/browse/HIVE-5581), [HIVE-4945](https://issues.apache.org/jira/browse/HIVE-4945), [HIVE-4642](https://issues.apache.org/jira/browse/HIVE-4642), [HIVE-4548](https://issues.apache.org/jira/browse/HIVE-4548)
  1. [[HIVE-664] optimize UDF split](https://issues.apache.org/jira/browse/HIVE-664)
+
 Patch
  1. [[HIVE-15743] vectorized text parsing: speed up double parse](https://issues.apache.org/jira/browse/HIVE-15743)
  1. [[HIVE-15741] Faster unsafe byte array comparisons](https://issues.apache.org/jira/browse/HIVE-15741)
