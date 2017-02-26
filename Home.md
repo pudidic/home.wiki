@@ -1,9 +1,5 @@
 Hive issues
 
-# Scale
-Patch
- 1. [[HIVE-15789] Vectorization: limit reduce vectorization to 32Mb chunks](https://issues.apache.org/jira/browse/HIVE-15789)
-
 # Speed
 Assigned
  1. [[HIVE-15988] LLAP: cache ORC ACID deltas](https://issues.apache.org/jira/browse/HIVE-15988)
@@ -29,10 +25,6 @@ Resolved
      * [HIVE-5761](https://issues.apache.org/jira/browse/HIVE-5761), [HIVE-5581](https://issues.apache.org/jira/browse/HIVE-5581), [HIVE-4945](https://issues.apache.org/jira/browse/HIVE-4945), [HIVE-4642](https://issues.apache.org/jira/browse/HIVE-4642), [HIVE-4548](https://issues.apache.org/jira/browse/HIVE-4548)
  1. [[HIVE-664] optimize UDF split](https://issues.apache.org/jira/browse/HIVE-664)
 
-# SQL
-Patch
- 1. [[HIVE-15975] Support the MOD function](https://issues.apache.org/jira/browse/HIVE-15975)
-
 # Bug
 Patch
  1. [[HIVE-15223] replace org.json usage in EximUtil with some alternative](https://issues.apache.org/jira/browse/HIVE-15223)
@@ -43,3 +35,11 @@ Resolved
  1. [[HIVE-5071] Address thread safety issues with HiveHistoryUtil](https://issues.apache.org/jira/browse/HIVE-5071)
  1. [[HIVE-4280] TestRetryingHMSHandler is failing on trunk.](https://issues.apache.org/jira/browse/HIVE-4280)
  1. [[HIVE-3846] alter view rename NPEs with authorization on.](https://issues.apache.org/jira/browse/HIVE-3846)
+
+# Scale
+Patch
+ 1. [[HIVE-15789] Vectorization: limit reduce vectorization to 32Mb chunks](https://issues.apache.org/jira/browse/HIVE-15789)
+
+# SQL
+Patch
+ 1. [[HIVE-15975] Support the MOD function](https://issues.apache.org/jira/browse/HIVE-15975)
