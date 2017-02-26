@@ -37,6 +37,7 @@ Patch
 Patch
  1. [[HIVE-15223] replace org.json usage in EximUtil with some alternative](https://issues.apache.org/jira/browse/HIVE-15223)
  1. [[HIVE-15222] replace org.json usage in ExplainTask/TezTask related classes with some alternative](https://issues.apache.org/jira/browse/HIVE-15222)
+
 Resolved
  1. [[HIVE-5490] SUBSTR(col, 1, 0) returns wrong result in vectorized mode](https://issues.apache.org/jira/browse/HIVE-5490)
  1. [[HIVE-5071] Address thread safety issues with HiveHistoryUtil](https://issues.apache.org/jira/browse/HIVE-5071)
