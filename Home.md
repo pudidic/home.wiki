@@ -13,14 +13,6 @@ Assigned
  1. [[HIVE-13306] Better Decimal vectorization](https://issues.apache.org/jira/browse/HIVE-13306)
  1. [[HIVE-12350] Boolean bitwise operation optimization for SIMD](https://issues.apache.org/jira/browse/HIVE-12350)
 
-Resolved
- 1. [[HIVE-14573] Vectorization: Implement StringExpr::find()](https://issues.apache.org/jira/browse/HIVE-14573)
- 1. [[HIVE-10179] Optimization for SIMD instructions in Hive](https://issues.apache.org/jira/browse/HIVE-10179)
-     * [HIVE-12358](https://issues.apache.org/jira/browse/HIVE-12358), [HIVE-12348](https://issues.apache.org/jira/browse/HIVE-12348), [HIVE-11533](https://issues.apache.org/jira/browse/HIVE-11533), [HIVE-11521](https://issues.apache.org/jira/browse/HIVE-11521), [HIVE-10238](https://issues.apache.org/jira/browse/HIVE-10238)
- 1. [[HIVE-4160] Vectorized Query Execution in Hive](https://issues.apache.org/jira/browse/HIVE-4160)
-     * [HIVE-5761](https://issues.apache.org/jira/browse/HIVE-5761), [HIVE-5581](https://issues.apache.org/jira/browse/HIVE-5581), [HIVE-4945](https://issues.apache.org/jira/browse/HIVE-4945), [HIVE-4642](https://issues.apache.org/jira/browse/HIVE-4642), [HIVE-4548](https://issues.apache.org/jira/browse/HIVE-4548)
- 1. [[HIVE-664] optimize UDF split](https://issues.apache.org/jira/browse/HIVE-664)
-
 Patch
  1. [[HIVE-15743] vectorized text parsing: speed up double parse](https://issues.apache.org/jira/browse/HIVE-15743)
  1. [[HIVE-15741] Faster unsafe byte array comparisons](https://issues.apache.org/jira/browse/HIVE-15741)
@@ -28,6 +20,14 @@ Patch
  1. [[HIVE-12631] LLAP: support ORC ACID tables](https://issues.apache.org/jira/browse/HIVE-12631)
  1. [[HIVE-11529] Loop optimization for SIMD in IfExprLong\*Long\*](https://issues.apache.org/jira/browse/HIVE-11529)
  1. [[HIVE-1626] stop using java.util.Stack](https://issues.apache.org/jira/browse/HIVE-1626)
+
+Resolved
+ 1. [[HIVE-14573] Vectorization: Implement StringExpr::find()](https://issues.apache.org/jira/browse/HIVE-14573)
+ 1. [[HIVE-10179] Optimization for SIMD instructions in Hive](https://issues.apache.org/jira/browse/HIVE-10179)
+     * [HIVE-12358](https://issues.apache.org/jira/browse/HIVE-12358), [HIVE-12348](https://issues.apache.org/jira/browse/HIVE-12348), [HIVE-11533](https://issues.apache.org/jira/browse/HIVE-11533), [HIVE-11521](https://issues.apache.org/jira/browse/HIVE-11521), [HIVE-10238](https://issues.apache.org/jira/browse/HIVE-10238)
+ 1. [[HIVE-4160] Vectorized Query Execution in Hive](https://issues.apache.org/jira/browse/HIVE-4160)
+     * [HIVE-5761](https://issues.apache.org/jira/browse/HIVE-5761), [HIVE-5581](https://issues.apache.org/jira/browse/HIVE-5581), [HIVE-4945](https://issues.apache.org/jira/browse/HIVE-4945), [HIVE-4642](https://issues.apache.org/jira/browse/HIVE-4642), [HIVE-4548](https://issues.apache.org/jira/browse/HIVE-4548)
+ 1. [[HIVE-664] optimize UDF split](https://issues.apache.org/jira/browse/HIVE-664)
 
 # SQL
 Patch
