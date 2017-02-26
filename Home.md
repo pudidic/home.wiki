@@ -9,7 +9,7 @@ Hive issues
  * [[HIVE-13306] Better Decimal vectorization](https://issues.apache.org/jira/browse/HIVE-13306)
  * [[HIVE-12350] Boolean bitwise operation optimization for SIMD](https://issues.apache.org/jira/browse/HIVE-12350)
 
-**Patch available (9)**
+**Patch available (10)**
 * Improvement
  * [[HIVE-15975] Support the MOD function](https://issues.apache.org/jira/browse/HIVE-15975)
  * [[HIVE-15789] Vectorization: limit reduce vectorization to 32Mb chunks](https://issues.apache.org/jira/browse/HIVE-15789)
