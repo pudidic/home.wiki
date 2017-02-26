@@ -1,25 +1,25 @@
 Hive issues
 
 # Scale
-* Patch
+Patch
  1. [[HIVE-15789] Vectorization: limit reduce vectorization to 32Mb chunks](https://issues.apache.org/jira/browse/HIVE-15789)
 
 # Speed
-* Assigned
+Assigned
  1. [[HIVE-15988] LLAP: cache ORC ACID deltas](https://issues.apache.org/jira/browse/HIVE-15988)
  1. [[HIVE-15824] Loop optimization for SIMD in double comparisons](https://issues.apache.org/jira/browse/HIVE-15824)
  1. [[HIVE-15816] Loop optimization for SIMD in IfExprDouble\*Double\*](https://issues.apache.org/jira/browse/HIVE-15816)
  1. [[HIVE-15768] Vectorized JSON UDF](https://issues.apache.org/jira/browse/HIVE-15768)
  1. [[HIVE-13306] Better Decimal vectorization](https://issues.apache.org/jira/browse/HIVE-13306)
  1. [[HIVE-12350] Boolean bitwise operation optimization for SIMD](https://issues.apache.org/jira/browse/HIVE-12350)
-* Resolved
+Resolved
  1. [[HIVE-14573] Vectorization: Implement StringExpr::find()](https://issues.apache.org/jira/browse/HIVE-14573)
  1. [[HIVE-10179] Optimization for SIMD instructions in Hive](https://issues.apache.org/jira/browse/HIVE-10179)
      * [HIVE-12358](https://issues.apache.org/jira/browse/HIVE-12358), [HIVE-12348](https://issues.apache.org/jira/browse/HIVE-12348), [HIVE-11533](https://issues.apache.org/jira/browse/HIVE-11533), [HIVE-11521](https://issues.apache.org/jira/browse/HIVE-11521), [HIVE-10238](https://issues.apache.org/jira/browse/HIVE-10238)
  1. [[HIVE-4160] Vectorized Query Execution in Hive](https://issues.apache.org/jira/browse/HIVE-4160)
      * [HIVE-5761](https://issues.apache.org/jira/browse/HIVE-5761), [HIVE-5581](https://issues.apache.org/jira/browse/HIVE-5581), [HIVE-4945](https://issues.apache.org/jira/browse/HIVE-4945), [HIVE-4642](https://issues.apache.org/jira/browse/HIVE-4642), [HIVE-4548](https://issues.apache.org/jira/browse/HIVE-4548)
  1. [[HIVE-664] optimize UDF split](https://issues.apache.org/jira/browse/HIVE-664)
-* Patch
+Patch
  1. [[HIVE-15743] vectorized text parsing: speed up double parse](https://issues.apache.org/jira/browse/HIVE-15743)
  1. [[HIVE-15741] Faster unsafe byte array comparisons](https://issues.apache.org/jira/browse/HIVE-15741)
  1. [[HIVE-14450] Vectorization: StringExpr::truncate() can assume 1 byte per-char minimum](https://issues.apache.org/jira/browse/HIVE-14450)
@@ -28,14 +28,14 @@ Hive issues
  1. [[HIVE-1626] stop using java.util.Stack](https://issues.apache.org/jira/browse/HIVE-1626)
 
 # SQL
-* Patch
+Patch
  1. [[HIVE-15975] Support the MOD function](https://issues.apache.org/jira/browse/HIVE-15975)
 
 # Bug
-* Patch
+Patch
  1. [[HIVE-15223] replace org.json usage in EximUtil with some alternative](https://issues.apache.org/jira/browse/HIVE-15223)
  1. [[HIVE-15222] replace org.json usage in ExplainTask/TezTask related classes with some alternative](https://issues.apache.org/jira/browse/HIVE-15222)
-* Resolved
+Resolved
  1. [[HIVE-5490] SUBSTR(col, 1, 0) returns wrong result in vectorized mode](https://issues.apache.org/jira/browse/HIVE-5490)
  1. [[HIVE-5071] Address thread safety issues with HiveHistoryUtil](https://issues.apache.org/jira/browse/HIVE-5071)
  1. [[HIVE-4280] TestRetryingHMSHandler is failing on trunk.](https://issues.apache.org/jira/browse/HIVE-4280)
