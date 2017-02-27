@@ -30,7 +30,11 @@ Resolved
      1. [[HIVE-11521] Loop optimization for SIMD in logical operators](https://issues.apache.org/jira/browse/HIVE-11521)
      1. [[HIVE-10238] Loop optimization for SIMD in IfExprColumnColumn.txt](https://issues.apache.org/jira/browse/HIVE-10238)
  1. [[HIVE-4160] Vectorized Query Execution in Hive](https://issues.apache.org/jira/browse/HIVE-4160)
-     * [HIVE-5761](https://issues.apache.org/jira/browse/HIVE-5761), [HIVE-5581](https://issues.apache.org/jira/browse/HIVE-5581), [HIVE-4945](https://issues.apache.org/jira/browse/HIVE-4945), [HIVE-4642](https://issues.apache.org/jira/browse/HIVE-4642), [HIVE-4548](https://issues.apache.org/jira/browse/HIVE-4548)
+     1. [[HIVE-5761] Implement vectorized support for the DATE data type](https://issues.apache.org/jira/browse/HIVE-5761)
+     1. [[HIVE-5581] Implement vectorized year/month/day... etc. for string arguments](https://issues.apache.org/jira/browse/HIVE-5581)
+     1. [[HIVE-4945] Make RLIKE/REGEXP run end-to-end by updating VectorizationContext](https://issues.apache.org/jira/browse/HIVE-4945)
+     1. [[HIVE-4642] Implement vectorized RLIKE and REGEXP filter expressions](https://issues.apache.org/jira/browse/HIVE-4642)
+     1. [[HIVE-4548] Speed up vectorized LIKE filter for special cases abc%, %abc and %abc%](https://issues.apache.org/jira/browse/HIVE-4548)
  1. [[HIVE-664] optimize UDF split](https://issues.apache.org/jira/browse/HIVE-664)
 
 # SQL
