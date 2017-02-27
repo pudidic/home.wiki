@@ -31,13 +31,13 @@ Hive issues
  1. [[HIVE-15977] Support standard ARRAY_AGG](https://issues.apache.org/jira/browse/HIVE-15977)
 
 ### Patch
+ 1. [[HIVE-15826] Add 'serialization.encoding' To All SerDes](https://issues.apache.org/jira/browse/HIVE-15826)
+ 1. [[HIVE-15223] replace org.json usage in EximUtil with some alternative](https://issues.apache.org/jira/browse/HIVE-15223)
+ 1. [[HIVE-15222] replace org.json usage in ExplainTask/TezTask related classes with some alternative](https://issues.apache.org/jira/browse/HIVE-15222)
  1. [[HIVE-13554] [Umbrella] SQL:2011 compliance](https://issues.apache.org/jira/browse/HIVE-13554)
      1. [[HIVE-15979] Support character_length and octet_length](https://issues.apache.org/jira/browse/HIVE-15979)
      1. [[HIVE-15975] Support the MOD function](https://issues.apache.org/jira/browse/HIVE-15975)
      1. [[HIVE-15939] Make cast expressions comply more to sql2011](https://issues.apache.org/jira/browse/HIVE-15939)
-     1. [[HIVE-15826] Add 'serialization.encoding' To All SerDes](https://issues.apache.org/jira/browse/HIVE-15826)
- 1. [[HIVE-15223] replace org.json usage in EximUtil with some alternative](https://issues.apache.org/jira/browse/HIVE-15223)
- 1. [[HIVE-15222] replace org.json usage in ExplainTask/TezTask related classes with some alternative](https://issues.apache.org/jira/browse/HIVE-15222)
 
 ## Scale
 ### Patch
