@@ -40,6 +40,7 @@ Resolved
 # SQL
 Assigned
  1. [[HIVE-15977] Support standard ARRAY_AGG](https://issues.apache.org/jira/browse/HIVE-15977)
+ 1. [[HIVE-15826] Add 'serialization.encoding' To All SerDes](https://issues.apache.org/jira/browse/HIVE-15826)
 
 Patch
  1. [[HIVE-13554] [Umbrella] SQL:2011 compliance](https://issues.apache.org/jira/browse/HIVE-13554)
