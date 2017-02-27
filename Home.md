@@ -2,7 +2,7 @@ Hive issues
 
 | Time | Speed | SQL | Scale |
 |------|-------|-----|-------|
-| 1Q 2017 | [HIVE-15743](https://issues.apache.org/jira/browse/HIVE-15743), [HIVE-15741](https://issues.apache.org/jira/browse/HIVE-15741), [HIVE-14573](https://issues.apache.org/jira/browse/HIVE-14573), [HIVE-14450](https://issues.apache.org/jira/browse/HIVE-14450), [HIVE-12631](https://issues.apache.org/jira/browse/HIVE-12631), [HIVE-1626](https://issues.apache.org/jira/browse/HIVE-1626) | [HIVE-15979](https://issues.apache.org/jira/browse/HIVE-15979), [HIVE-15975](https://issues.apache.org/jira/browse/HIVE-15975), [HIVE-15223](https://issues.apache.org/jira/browse/HIVE-15223), [HIVE-15222](https://issues.apache.org/jira/browse/HIVE-15222)| [HIVE-15789](https://issues.apache.org/jira/browse/HIVE-15789)|
+| 1Q 2017 | [HIVE-15743](https://issues.apache.org/jira/browse/HIVE-15743), [HIVE-15741](https://issues.apache.org/jira/browse/HIVE-15741), [HIVE-14573](https://issues.apache.org/jira/browse/HIVE-14573), [HIVE-14450](https://issues.apache.org/jira/browse/HIVE-14450), [HIVE-12631](https://issues.apache.org/jira/browse/HIVE-12631), [HIVE-1626](https://issues.apache.org/jira/browse/HIVE-1626) | [HIVE-15979](https://issues.apache.org/jira/browse/HIVE-15979), [HIVE-15975](https://issues.apache.org/jira/browse/HIVE-15975), [HIVE-15939](https://issues.apache.org/jira/browse/HIVE-15939), [HIVE-15223](https://issues.apache.org/jira/browse/HIVE-15223), [HIVE-15222](https://issues.apache.org/jira/browse/HIVE-15222)| [HIVE-15789](https://issues.apache.org/jira/browse/HIVE-15789)|
 
 # Speed
 Assigned
@@ -33,6 +33,7 @@ Resolved
 Patch
  1. [[HIVE-15979] Support character_length and octet_length](https://issues.apache.org/jira/browse/HIVE-15979)
  1. [[HIVE-15975] Support the MOD function](https://issues.apache.org/jira/browse/HIVE-15975)
+ 1. [[HIVE-15939] Make cast expressions comply more to sql2011](https://issues.apache.org/jira/browse/HIVE-15939)
  1. [[HIVE-15223] replace org.json usage in EximUtil with some alternative](https://issues.apache.org/jira/browse/HIVE-15223)
  1. [[HIVE-15222] replace org.json usage in ExplainTask/TezTask related classes with some alternative](https://issues.apache.org/jira/browse/HIVE-15222)
 
