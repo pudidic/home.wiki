@@ -14,7 +14,6 @@
  1. [[HIVE-12350] Boolean bitwise operation optimization for SIMD](https://issues.apache.org/jira/browse/HIVE-12350)
 
 ### Patch
- 1. **[[HIVE-15743] vectorized text parsing: speed up double parse](https://issues.apache.org/jira/browse/HIVE-15743)**
  1. **[[HIVE-15741] Faster unsafe byte array comparisons](https://issues.apache.org/jira/browse/HIVE-15741)**
  1. [[HIVE-14450] Vectorization: StringExpr::truncate() can assume 1 byte per-char minimum](https://issues.apache.org/jira/browse/HIVE-14450)
  1. **[[HIVE-12631] LLAP: support ORC ACID tables](https://issues.apache.org/jira/browse/HIVE-12631)**
@@ -22,6 +21,7 @@
  1. [[HIVE-1626] stop using java.util.Stack](https://issues.apache.org/jira/browse/HIVE-1626)
 
 ### Resolved
+ 1. **[[HIVE-15743] vectorized text parsing: speed up double parse](https://issues.apache.org/jira/browse/HIVE-15743)**
  1. **[[HIVE-14573] Vectorization: Implement StringExpr::find()](https://issues.apache.org/jira/browse/HIVE-14573)**
  1. [[HIVE-664] optimize UDF split](https://issues.apache.org/jira/browse/HIVE-664)
 
