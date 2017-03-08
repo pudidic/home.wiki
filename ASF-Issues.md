@@ -10,7 +10,7 @@
  1. [[HIVE-15824] Loop optimization for SIMD in double comparisons](https://issues.apache.org/jira/browse/HIVE-15824)
  1. [[HIVE-15816] Loop optimization for SIMD in IfExprDouble\*Double\*](https://issues.apache.org/jira/browse/HIVE-15816)
  1. [[HIVE-15768] Vectorized JSON UDF](https://issues.apache.org/jira/browse/HIVE-15768)
- 1. [HIVE-15468] Enhance the vectorized execution engine to support complex types](https://issues.apache.org/jira/browse/HIVE-15468)
+ 1. [[HIVE-15468] Enhance the vectorized execution engine to support complex types](https://issues.apache.org/jira/browse/HIVE-15468)
  1. [[HIVE-13306] Better Decimal vectorization](https://issues.apache.org/jira/browse/HIVE-13306)
  1. [[HIVE-12350] Boolean bitwise operation optimization for SIMD](https://issues.apache.org/jira/browse/HIVE-12350)
 
