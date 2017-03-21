@@ -16,6 +16,7 @@
  1. [[HIVE-12350] Boolean bitwise operation optimization for SIMD](https://issues.apache.org/jira/browse/HIVE-12350)
 
 ### Patch
+ 1. [[HIVE-16198] Vectorize GenericUDFIndex for ARRAY](https://issues.apache.org/jira/browse/HIVE-16198)
  1. **[[HIVE-15741] Faster unsafe byte array comparisons](https://issues.apache.org/jira/browse/HIVE-15741)**
  1. [[HIVE-14450] Vectorization: StringExpr::truncate() can assume 1 byte per-char minimum](https://issues.apache.org/jira/browse/HIVE-14450)
  1. **[[HIVE-12631] LLAP: support ORC ACID tables](https://issues.apache.org/jira/browse/HIVE-12631)**
